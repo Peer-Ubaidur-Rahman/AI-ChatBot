@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "category": "Internship Overview",
+    "question": "What is the CodeAlpha Artificial Intelligence Internship?",
+    "answer": "The CodeAlpha Artificial Intelligence Internship is a hands-on remote program offering practical experience in AI model development, NLP, machine learning workflows, and real-time data processing."
+  },
+  {
+    "id": 2,
+    "category": "Task Requirements",
+    "question": "How many tasks do I need to complete to get the certificate?",
+    "answer": "You must complete any 2 or 3 out of the 4 assigned tasks in your domain. Submitting only 1 task is considered incomplete and will not qualify for a completion certificate."
+  },
+  {
+    "id": 3,
+    "category": "GitHub Submission",
+    "question": "How should I name my GitHub repository?",
+    "answer": "Upload your complete source code to a public GitHub repository named in the format CodeAlpha_ProjectName (for example, CodeAlpha_FAQChatbot or CodeAlpha_LanguageTranslationTool)."
+  },
+  {
+    "id": 4,
+    "category": "LinkedIn Rules",
+    "question": "What do I need to post on LinkedIn for my internship?",
+    "answer": "First, share your internship offer/status on LinkedIn tagging @CodeAlpha. Second, post a video explanation demonstrating each completed project along with its GitHub repository link."
+  },
+  {
+    "id": 5,
+    "category": "Submission Process",
+    "question": "Where and how do I submit my completed tasks?",
+    "answer": "Submit your completed tasks using the official Submission Form shared in your respective CodeAlpha WhatsApp group before the deadline."
+  },
+  {
+    "id": 6,
+    "category": "Perks & Certificates",
+    "question": "What perks and certificates are provided after completing the internship?",
+    "answer": "Interns receive an Internship Offer Letter, QR-Verified Completion Certificate, Unique ID Certificate, Letter of Recommendation (based on performance), and placement/resume building support."
+  },
+  {
+    "id": 7,
+    "category": "Letter of Recommendation",
+    "question": "How can I earn a Letter of Recommendation (LoR)?",
+    "answer": "Letters of Recommendation are awarded based on performance—completing 3 tasks with clean code, clear documentation, and well-explained LinkedIn demo videos increases your chances."
+  },
+  {
+    "id": 8,
+    "category": "Project Domains",
+    "question": "What are the 4 tasks in the Artificial Intelligence domain?",
+    "answer": "The 4 AI tasks are: Task 1 (Language Translation Tool), Task 2 (Chatbot for FAQs), Task 3 (Music Generation with AI), and Task 4 (Object Detection and Tracking)."
+  },
+  {
+    "id": 9,
+    "category": "Technical Help",
+    "question": "Can I build a web interface for my AI tasks?",
+    "answer": "Yes! Building a clean web UI using FastAPI or Streamlit makes your projects interactive, easier to test, and much clearer when recording your LinkedIn demo video."
+  },
+  {
+    "id": 10,
+    "category": "Contact & Support",
+    "question": "How can I contact CodeAlpha support if I face issues?",
+    "answer": "You can reach CodeAlpha via email at services@codealpha.tech or services.codealpha@gmail.com, visit www.codealpha.tech, or message on WhatsApp at +91 9336576683."
+  },
+  {
+    "id": 11,
+    "category": "NLP Architecture",
+    "question": "How does this FAQ chatbot understand user questions?",
+    "answer": "This chatbot preprocesses text using NLTK (tokenization, stopword removal, and lemmatization), converts questions into TF-IDF vectors, and computes Cosine Similarity to find the best matching FAQ—with an optional Groq AI fallback for general questions."
+  },
+  {
+    "id": 12,
+    "category": "Verification",
+    "question": "Are CodeAlpha certificates verifiable?",
+    "answer": "Yes, every completion certificate comes with a QR code and a Unique ID that employers and recruiters can verify directly."
+  },
+  {
+    "id": 13,
+    "category": "Internship Procedure",
+    "question": "What is the step-by-step internship procedure?",
+    "answer": "1) Receive your Offer Letter and share it on LinkedIn tagging @CodeAlpha. 2) Complete any 2 or 3 tasks from your domain list. 3) Upload code to GitHub as CodeAlpha_ProjectName. 4) Post a demo video on LinkedIn with the GitHub link. 5) Submit via the WhatsApp group form."
+  },
+  {
+    "id": 14,
+    "category": "Other Domains",
+    "question": "What other internship domains does CodeAlpha offer besides AI?",
+    "answer": "Besides Artificial Intelligence, CodeAlpha offers internships in Web Development, Data Science, Machine Learning, Python Programming, Java, C++, Android Development, UI/UX Design, and Cyber Security. Visit www.codealpha.tech for full details."
+  }
+]
